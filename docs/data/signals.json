@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-11-29T22:19:31.125500+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "59248.38",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-28.9"
+  },
+  {
+    "timestamp": "2026-11-29T22:19:35.667382+00:00",
+    "ticker": "ETH",
+    "action": "BUY_SIGNAL",
+    "price": "1635.46",
+    "notes": "RSI oversold: 27.1"
+  },
+  {
     "timestamp": "2026-11-29T12:43:15.055017+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -136,19 +152,5 @@
     "action": "BUY_SIGNAL",
     "price": "1689.01",
     "notes": "RSI oversold: 26.5"
-  },
-  {
-    "timestamp": "2026-11-27T00:07:47.393955+00:00",
-    "ticker": "FET",
-    "action": "ALERT",
-    "price": "0.12",
-    "notes": "Major move: 11.0%"
-  },
-  {
-    "timestamp": "2026-11-27T00:07:47.979629+00:00",
-    "ticker": "DOGE",
-    "action": "BUY_SIGNAL",
-    "price": "0.06",
-    "notes": "RSI oversold: 29.3"
   }
 ]
