@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-11-30T14:39:21.014337+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "59208.18",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-28.9"
+  },
+  {
+    "timestamp": "2026-11-30T14:39:21.694774+00:00",
+    "ticker": "MSTR",
+    "action": "BUY_SIGNAL",
+    "price": "79.74",
+    "notes": "RSI oversold: 17.13"
+  },
+  {
+    "timestamp": "2026-11-30T14:39:22.216110+00:00",
+    "ticker": "COIN",
+    "action": "BUY_SIGNAL",
+    "price": "106.74",
+    "notes": "RSI oversold: 25.79"
+  },
+  {
+    "timestamp": "2026-11-30T14:39:26.362108+00:00",
+    "ticker": "MSFT",
+    "action": "BUY_SIGNAL",
+    "price": "491.41",
+    "notes": "RSI oversold: 21.15"
+  },
+  {
+    "timestamp": "2026-11-30T14:39:29.761019+00:00",
+    "ticker": "ETH",
+    "action": "BUY_SIGNAL",
+    "price": "1642.45",
+    "notes": "RSI oversold: 29.48"
+  },
+  {
     "timestamp": "2026-11-29T22:19:31.125500+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -115,42 +152,5 @@
     "action": "BUY_SIGNAL",
     "price": "489.93",
     "notes": "RSI oversold: 28.96"
-  },
-  {
-    "timestamp": "2026-11-27T00:07:43.341505+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "60518.25",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-27.3"
-  },
-  {
-    "timestamp": "2026-11-27T00:07:43.753459+00:00",
-    "ticker": "MSTR",
-    "action": "BUY_SIGNAL",
-    "price": "79.96",
-    "notes": "RSI oversold: 14.72"
-  },
-  {
-    "timestamp": "2026-11-27T00:07:43.998699+00:00",
-    "ticker": "COIN",
-    "action": "BUY_SIGNAL",
-    "price": "103.72",
-    "notes": "RSI oversold: 22.61"
-  },
-  {
-    "timestamp": "2026-11-27T00:07:45.608047+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "489.93",
-    "notes": "RSI oversold: 28.96"
-  },
-  {
-    "timestamp": "2026-11-27T00:07:46.993401+00:00",
-    "ticker": "ETH",
-    "action": "BUY_SIGNAL",
-    "price": "1689.01",
-    "notes": "RSI oversold: 26.5"
   }
 ]
