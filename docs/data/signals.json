@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-01T06:13:10.895548+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "60328.58",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-27.6"
+  },
+  {
+    "timestamp": "2026-12-01T06:13:11.303957+00:00",
+    "ticker": "MSTR",
+    "action": "BUY_SIGNAL",
+    "price": "79.55",
+    "notes": "RSI oversold: 17.09"
+  },
+  {
+    "timestamp": "2026-12-01T06:13:11.785609+00:00",
+    "ticker": "COIN",
+    "action": "BUY_SIGNAL",
+    "price": "103.91",
+    "notes": "RSI oversold: 24.64"
+  },
+  {
+    "timestamp": "2026-12-01T06:13:13.816791+00:00",
+    "ticker": "MSFT",
+    "action": "BUY_SIGNAL",
+    "price": "487.2",
+    "notes": "RSI oversold: 20.22"
+  },
+  {
     "timestamp": "2026-11-30T14:39:21.014337+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -122,35 +152,5 @@
     "action": "BUY_SIGNAL",
     "price": "1658.94",
     "notes": "RSI oversold: 28.95"
-  },
-  {
-    "timestamp": "2026-11-27T13:13:43.327665+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "61461.27",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-26.2"
-  },
-  {
-    "timestamp": "2026-11-27T13:13:43.728828+00:00",
-    "ticker": "MSTR",
-    "action": "BUY_SIGNAL",
-    "price": "79.96",
-    "notes": "RSI oversold: 14.72"
-  },
-  {
-    "timestamp": "2026-11-27T13:13:43.967561+00:00",
-    "ticker": "COIN",
-    "action": "BUY_SIGNAL",
-    "price": "103.72",
-    "notes": "RSI oversold: 22.61"
-  },
-  {
-    "timestamp": "2026-11-27T13:13:46.149002+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "489.93",
-    "notes": "RSI oversold: 28.96"
   }
 ]
