@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-12-03T17:33:40.560349+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "53339.99",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-35.9"
+  },
+  {
+    "timestamp": "2026-12-03T17:33:41.473802+00:00",
+    "ticker": "MSTR",
+    "action": "ALERT",
+    "price": "72.2",
+    "notes": "Major move: -14.0%"
+  },
+  {
+    "timestamp": "2026-12-03T17:33:42.014717+00:00",
+    "ticker": "COIN",
+    "action": "BUY_SIGNAL",
+    "price": "98.93",
+    "notes": "RSI oversold: 25.99"
+  },
+  {
+    "timestamp": "2026-12-03T17:33:46.176456+00:00",
+    "ticker": "MSFT",
+    "action": "BUY_SIGNAL",
+    "price": "468.42",
+    "notes": "RSI oversold: 20.45"
+  },
+  {
+    "timestamp": "2026-12-03T17:33:46.869019+00:00",
+    "ticker": "SOXL",
+    "action": "ALERT",
+    "price": "47.78",
+    "notes": "Major move: 13.5%"
+  },
+  {
     "timestamp": "2026-12-02T13:18:33.611223+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -111,48 +148,5 @@
     "action": "BUY_SIGNAL",
     "price": "1635.46",
     "notes": "RSI oversold: 27.1"
-  },
-  {
-    "timestamp": "2026-11-29T12:43:15.055017+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "58815.9",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-29.4"
-  },
-  {
-    "timestamp": "2026-11-29T12:43:19.144479+00:00",
-    "ticker": "ETH",
-    "action": "BUY_SIGNAL",
-    "price": "1633.9",
-    "notes": "RSI oversold: 27.01"
-  },
-  {
-    "timestamp": "2026-11-28T22:15:57.860918+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "59258.95",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-28.8"
-  },
-  {
-    "timestamp": "2026-11-28T12:29:10.974444+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "59212.73",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-28.9"
-  },
-  {
-    "timestamp": "2026-11-27T23:46:53.168864+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "59785.32",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-28.2"
   }
 ]
