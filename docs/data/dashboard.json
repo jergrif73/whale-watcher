@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04 22:49:00",
+  "generated_at": "2026-12-05 12:43:32",
   "deep_analysis_enabled": false,
   "portfolio": [
     {
       "symbol": "BTC",
       "yf_symbol": "BTC-USD",
-      "price": 45546.63,
+      "price": 42463.96,
       "amount_invested": 4.29,
-      "current_value": 2.35,
+      "current_value": 2.19,
       "trend": "DOWN",
-      "rsi": 18.5,
-      "signal": "\ud83d\uded1 STOP LOSS -45.3%",
+      "rsi": 11.3,
+      "signal": "\ud83d\uded1 STOP LOSS -49.0%",
       "color": "red",
       "action": "SELL_ALL",
       "priority": 100,
@@ -18,25 +18,20 @@
         "Hard stop loss triggered at -15.0%",
         "Cut losses to preserve capital"
       ],
-      "risk_score": 87,
+      "risk_score": 97,
       "whale_intel": "",
       "holding_days": null,
-      "gain_loss_pct": -45.3,
-      "gain_loss_dollars": -1.94,
-      "daily_change": -13.7,
-      "weekly_change": -23.22,
-      "vol_ratio": 2.09,
+      "gain_loss_pct": -49.0,
+      "gain_loss_dollars": -2.1,
+      "daily_change": -6.4,
+      "weekly_change": -29.18,
+      "vol_ratio": 2.33,
       "vol_pattern": "DISTRIBUTION",
       "peak_since_buy": 85594.55,
-      "drawdown_from_peak": -46.8,
-      "support": 46067.26,
-      "resistance": 66055.1,
+      "drawdown_from_peak": -50.4,
+      "support": 41949.04,
+      "resistance": 65604.6,
       "price_history": [
-        {
-          "date": "2026-11-05",
-          "close": 75942.12,
-          "volume": 48407763452
-        },
         {
           "date": "2026-11-06",
           "close": 75746.93,
@@ -179,8 +174,13 @@
         },
         {
           "date": "2026-12-04",
-          "close": 45546.63,
-          "volume": 80663969792
+          "close": 45358.29,
+          "volume": 95890660337
+        },
+        {
+          "date": "2026-12-05",
+          "close": 42463.96,
+          "volume": 104420556800
         }
       ],
       "is_owned": true,
@@ -205,14 +205,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 20.58,
-      "signal": "\u2705 BUY DIP",
-      "color": "green",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -9.2,
       "weekly_change": -19.46,
-      "vol_ratio": 1.8219545224655416,
+      "vol_ratio": 1.8590678936629093,
       "vol_pattern": "DISTRIBUTION",
       "support": 63.53,
       "resistance": 130.64,
@@ -365,7 +365,7 @@
         {
           "date": "2026-12-04",
           "close": 64.4,
-          "volume": 62682159
+          "volume": 63959000
         }
       ],
       "is_owned": false
@@ -379,16 +379,16 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 24.3,
-      "signal": "\u2705 BUY DIP",
-      "color": "green",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -6.2,
       "weekly_change": -11.96,
-      "vol_ratio": 1.4502309752550049,
+      "vol_ratio": 1.4724425386096296,
       "vol_pattern": "DISTRIBUTION",
-      "support": 90.68,
+      "support": 90.67,
       "resistance": 139.75,
       "price_history": [
         {
@@ -539,7 +539,7 @@
         {
           "date": "2026-12-04",
           "close": 91.32,
-          "volume": 15404861
+          "volume": 15640800
         }
       ],
       "is_owned": false
@@ -553,14 +553,14 @@
       "shares": 0,
       "trend": "UP",
       "rsi": 56.55,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -3.3,
       "weekly_change": 8.03,
-      "vol_ratio": 0.8855076051403437,
+      "vol_ratio": 0.9086397636612906,
       "vol_pattern": "NEUTRAL",
       "support": 344.33,
       "resistance": 430.5,
@@ -713,7 +713,7 @@
         {
           "date": "2026-12-04",
           "close": 410.65,
-          "volume": 30369847
+          "volume": 31163200
         }
       ],
       "is_owned": false
@@ -727,14 +727,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 56.32,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -2.1,
       "weekly_change": 8.76,
-      "vol_ratio": 0.6133449235661493,
+      "vol_ratio": 0.6174127931495933,
       "vol_pattern": "NEUTRAL",
       "support": 142.28,
       "resistance": 184.88,
@@ -887,7 +887,7 @@
         {
           "date": "2026-12-04",
           "close": 177.92,
-          "volume": 14616261
+          "volume": 14713200
         }
       ],
       "is_owned": false
@@ -901,14 +901,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 39.87,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -7.8,
       "weekly_change": -6.88,
-      "vol_ratio": 0.9138512967214064,
+      "vol_ratio": 0.9327157291139855,
       "vol_pattern": "NEUTRAL",
       "support": 124.3,
       "resistance": 194.59,
@@ -1061,7 +1061,7 @@
         {
           "date": "2026-12-04",
           "close": 138.81,
-          "volume": 334956173
+          "volume": 341870600
         }
       ],
       "is_owned": false
@@ -1075,14 +1075,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 38.95,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "\ud83d\udc54 Insider Buy: 4645",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -8.0,
       "weekly_change": 11.11,
-      "vol_ratio": 0.8082077676726396,
+      "vol_ratio": 0.8115396542103748,
       "vol_pattern": "NEUTRAL",
       "support": 370.4,
       "resistance": 594.0,
@@ -1235,7 +1235,7 @@
         {
           "date": "2026-12-04",
           "close": 451.14,
-          "volume": 34429562
+          "volume": 34571500
         }
       ],
       "is_owned": false
@@ -1249,14 +1249,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 41.66,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -7.8,
       "weekly_change": 5.42,
-      "vol_ratio": 0.8862554259880057,
+      "vol_ratio": 0.9206151471615109,
       "vol_pattern": "ACCUMULATION",
       "support": 278.0,
       "resistance": 369.82,
@@ -1409,7 +1409,7 @@
         {
           "date": "2026-12-04",
           "close": 317.18,
-          "volume": 27148370
+          "volume": 28200900
         }
       ],
       "is_owned": false
@@ -1423,14 +1423,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 46.12,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -0.3,
       "weekly_change": 2.59,
-      "vol_ratio": 0.8522726958315254,
+      "vol_ratio": 0.8546599005200375,
       "vol_pattern": "NEUTRAL",
       "support": 558.68,
       "resistance": 655.75,
@@ -1583,7 +1583,7 @@
         {
           "date": "2026-12-04",
           "close": 625.7,
-          "volume": 13553437
+          "volume": 13591400
         }
       ],
       "is_owned": false
@@ -1597,14 +1597,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 44.93,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -2.2,
       "weekly_change": 4.5,
-      "vol_ratio": 0.6684775181341703,
+      "vol_ratio": 0.6733225892441468,
       "vol_pattern": "ACCUMULATION",
       "support": 262.73,
       "resistance": 304.97,
@@ -1757,7 +1757,7 @@
         {
           "date": "2026-12-04",
           "close": 285.39,
-          "volume": 28487624
+          "volume": 28694100
         }
       ],
       "is_owned": false
@@ -1771,16 +1771,16 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 16.32,
-      "signal": "\u2705 BUY DIP",
-      "color": "green",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -3.7,
       "weekly_change": -8.15,
-      "vol_ratio": 0.9719844836218716,
+      "vol_ratio": 0.980546380962528,
       "vol_pattern": "DISTRIBUTION",
-      "support": 446.2,
+      "support": 446.13,
       "resistance": 547.22,
       "price_history": [
         {
@@ -1931,7 +1931,7 @@
         {
           "date": "2026-12-04",
           "close": 450.0,
-          "volume": 27915997
+          "volume": 28161900
         }
       ],
       "is_owned": false
@@ -1945,14 +1945,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 38.04,
-      "signal": "\ud83d\udcc9 BIG MOVE (-19.8%)",
-      "color": "purple",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -19.8,
       "weekly_change": 19.3,
-      "vol_ratio": 0.9056504064278273,
+      "vol_ratio": 0.9232308217993034,
       "vol_pattern": "NEUTRAL",
       "support": 24.61,
       "resistance": 69.73,
@@ -2105,7 +2105,7 @@
         {
           "date": "2026-12-04",
           "close": 38.2,
-          "volume": 323541733
+          "volume": 329822300
         }
       ],
       "is_owned": false
@@ -2119,14 +2119,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 40.55,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -8.0,
       "weekly_change": 9.08,
-      "vol_ratio": 0.8108183886639514,
+      "vol_ratio": 0.8217796447010683,
       "vol_pattern": "ACCUMULATION",
       "support": 39.59,
       "resistance": 61.77,
@@ -2279,7 +2279,7 @@
         {
           "date": "2026-12-04",
           "close": 49.39,
-          "volume": 109034292
+          "volume": 110508300
         }
       ],
       "is_owned": false
@@ -2293,14 +2293,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 40.38,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -1.5,
       "weekly_change": 1.59,
-      "vol_ratio": 0.789692829778999,
+      "vol_ratio": 0.8063457959715813,
       "vol_pattern": "ACCUMULATION",
       "support": 686.75,
       "resistance": 763.04,
@@ -2453,7 +2453,7 @@
         {
           "date": "2026-12-04",
           "close": 728.08,
-          "volume": 52721220
+          "volume": 53833000
         }
       ],
       "is_owned": false
@@ -2467,14 +2467,14 @@
       "shares": 0,
       "trend": "DOWN",
       "rsi": 43.62,
-      "signal": "NEUTRAL",
-      "color": "black",
+      "signal": "\u23f8\ufe0f WEEKEND",
+      "color": "gray",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
       "daily_change": -2.6,
       "weekly_change": 3.23,
-      "vol_ratio": 0.8059089225500147,
+      "vol_ratio": 0.8226815830222053,
       "vol_pattern": "ACCUMULATION",
       "support": 606.23,
       "resistance": 695.57,
@@ -2627,7 +2627,7 @@
         {
           "date": "2026-12-04",
           "close": 654.41,
-          "volume": 51937276
+          "volume": 53018200
         }
       ],
       "is_owned": false
@@ -2635,29 +2635,24 @@
     {
       "symbol": "ETH",
       "yf_symbol": "ETH-USD",
-      "price": 1368.77,
+      "price": 1330.32,
       "entry_price": 0,
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 25.63,
-      "signal": "\ud83d\udcc9 BIG MOVE (-15.0%)",
-      "color": "purple",
+      "rsi": 14.09,
+      "signal": "\u2705 BUY DIP",
+      "color": "green",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -15.0,
-      "weekly_change": -16.84,
-      "vol_ratio": 1.9661631658378123,
+      "daily_change": -5.8,
+      "weekly_change": -19.6,
+      "vol_ratio": 2.6900382768985027,
       "vol_pattern": "DISTRIBUTION",
-      "support": 1413.31,
+      "support": 1325.78,
       "resistance": 1863.97,
       "price_history": [
-        {
-          "date": "2026-11-05",
-          "close": 2234.48,
-          "volume": 18667108887
-        },
         {
           "date": "2026-11-06",
           "close": 2235.05,
@@ -2800,8 +2795,13 @@
         },
         {
           "date": "2026-12-04",
-          "close": 1368.77,
-          "volume": 24321730560
+          "close": 1412.35,
+          "volume": 31201861419
+        },
+        {
+          "date": "2026-12-05",
+          "close": 1330.32,
+          "volume": 38637219840
         }
       ],
       "is_owned": false
@@ -2809,29 +2809,24 @@
     {
       "symbol": "SOL",
       "yf_symbol": "SOL-USD",
-      "price": 54.35,
+      "price": 55.43,
       "entry_price": 0,
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 24.98,
-      "signal": "\ud83d\udcc9 BIG MOVE (-21.0%)",
-      "color": "purple",
+      "rsi": 21.82,
+      "signal": "\u2705 BUY DIP",
+      "color": "green",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -21.0,
-      "weekly_change": -22.86,
-      "vol_ratio": 2.2872682801801063,
+      "daily_change": -3.7,
+      "weekly_change": -22.31,
+      "vol_ratio": 3.1953835307333964,
       "vol_pattern": "DISTRIBUTION",
-      "support": 60.03,
+      "support": 54.11,
       "resistance": 78.29,
       "price_history": [
-        {
-          "date": "2026-11-05",
-          "close": 89.14,
-          "volume": 4726459063
-        },
         {
           "date": "2026-11-06",
           "close": 90.06,
@@ -2974,8 +2969,13 @@
         },
         {
           "date": "2026-12-04",
-          "close": 54.35,
-          "volume": 6591201792
+          "close": 57.58,
+          "volume": 9396486353
+        },
+        {
+          "date": "2026-12-05",
+          "close": 55.43,
+          "volume": 11382865920
         }
       ],
       "is_owned": false
@@ -2983,29 +2983,24 @@
     {
       "symbol": "FET",
       "yf_symbol": "FET-USD",
-      "price": 0.1,
+      "price": 0.09,
       "entry_price": 0,
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 34.83,
-      "signal": "\ud83d\udcc9 BIG MOVE (-18.7%)",
-      "color": "purple",
+      "rsi": 36.15,
+      "signal": "\ud83d\udcc9 DISTRIBUTION",
+      "color": "orange",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -18.7,
-      "weekly_change": -22.61,
-      "vol_ratio": 1.064732834066566,
+      "daily_change": -2.7,
+      "weekly_change": -25.11,
+      "vol_ratio": 1.4679367700491142,
       "vol_pattern": "DISTRIBUTION",
-      "support": 0.1,
+      "support": 0.09,
       "resistance": 0.13,
       "price_history": [
-        {
-          "date": "2026-11-05",
-          "close": 0.14,
-          "volume": 167406902
-        },
         {
           "date": "2026-11-06",
           "close": 0.15,
@@ -3149,7 +3144,12 @@
         {
           "date": "2026-12-04",
           "close": 0.1,
-          "volume": 149230544
+          "volume": 175138150
+        },
+        {
+          "date": "2026-12-05",
+          "close": 0.09,
+          "volume": 211647664
         }
       ],
       "is_owned": false
@@ -3162,24 +3162,19 @@
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 28.51,
-      "signal": "\ud83d\udcc9 BIG MOVE (-22.6%)",
-      "color": "purple",
+      "rsi": 25.89,
+      "signal": "\u2705 BUY DIP",
+      "color": "green",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -22.6,
-      "weekly_change": -22.89,
-      "vol_ratio": 1.8784081286736776,
+      "daily_change": -6.5,
+      "weekly_change": -23.69,
+      "vol_ratio": 3.32065181005036,
       "vol_pattern": "DISTRIBUTION",
-      "support": 0.05,
+      "support": 0.04,
       "resistance": 0.06,
       "price_history": [
-        {
-          "date": "2026-11-05",
-          "close": 0.07,
-          "volume": 866812127
-        },
         {
           "date": "2026-11-06",
           "close": 0.07,
@@ -3322,8 +3317,13 @@
         },
         {
           "date": "2026-12-04",
+          "close": 0.05,
+          "volume": 1507454810
+        },
+        {
+          "date": "2026-12-05",
           "close": 0.04,
-          "volume": 941615872
+          "volume": 1991456640
         }
       ],
       "is_owned": false
@@ -3343,13 +3343,43 @@
   },
   "summary": {
     "total_invested": 4.29,
-    "total_current": 2.35,
-    "total_gain_loss": -1.94,
-    "total_gain_loss_pct": -45.22,
+    "total_current": 2.19,
+    "total_gain_loss": -2.1,
+    "total_gain_loss_pct": -48.95,
     "position_count": 1,
-    "avg_risk_score": 87.0
+    "avg_risk_score": 97.0
   },
   "recent_signals": [
+    {
+      "timestamp": "2026-12-05T12:43:33.059680+00:00",
+      "ticker": "BTC",
+      "action": "SELL_ALL",
+      "price": "42463.96",
+      "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+      "entry_price": "83275.93",
+      "gain_loss_pct": "-49.0"
+    },
+    {
+      "timestamp": "2026-12-05T12:43:36.868637+00:00",
+      "ticker": "ETH",
+      "action": "BUY_SIGNAL",
+      "price": "1330.32",
+      "notes": "RSI oversold: 14.09"
+    },
+    {
+      "timestamp": "2026-12-05T12:43:37.083698+00:00",
+      "ticker": "SOL",
+      "action": "BUY_SIGNAL",
+      "price": "55.43",
+      "notes": "RSI oversold: 21.82"
+    },
+    {
+      "timestamp": "2026-12-05T12:43:37.923843+00:00",
+      "ticker": "DOGE",
+      "action": "BUY_SIGNAL",
+      "price": "0.04",
+      "notes": "RSI oversold: 25.89"
+    },
     {
       "timestamp": "2026-12-04T22:49:01.291729+00:00",
       "ticker": "BTC",
@@ -3467,36 +3497,6 @@
       "action": "ALERT",
       "price": "72.2",
       "notes": "Major move: -14.0%"
-    },
-    {
-      "timestamp": "2026-12-03T17:33:42.014717+00:00",
-      "ticker": "COIN",
-      "action": "BUY_SIGNAL",
-      "price": "98.93",
-      "notes": "RSI oversold: 25.99"
-    },
-    {
-      "timestamp": "2026-12-03T17:33:46.176456+00:00",
-      "ticker": "MSFT",
-      "action": "BUY_SIGNAL",
-      "price": "468.42",
-      "notes": "RSI oversold: 20.45"
-    },
-    {
-      "timestamp": "2026-12-03T17:33:46.869019+00:00",
-      "ticker": "SOXL",
-      "action": "ALERT",
-      "price": "47.78",
-      "notes": "Major move: 13.5%"
-    },
-    {
-      "timestamp": "2026-12-02T13:18:33.611223+00:00",
-      "ticker": "BTC",
-      "action": "SELL_ALL",
-      "price": "59864.07",
-      "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-      "entry_price": "83275.93",
-      "gain_loss_pct": "-28.1"
     }
   ],
   "trade_history": [
@@ -3594,17 +3594,17 @@
       "losers": 1,
       "win_rate": 0.0,
       "total_gain": 0,
-      "total_loss": 1.94,
-      "net_pnl": -1.94,
+      "total_loss": 2.1,
+      "net_pnl": -2.1,
       "avg_win": 0,
-      "avg_loss": 1.94,
+      "avg_loss": 2.1,
       "profit_factor": 0.0,
       "categories": {
         "crypto": {
           "count": 1,
-          "pnl": -1.94,
+          "pnl": -2.1,
           "invested": 4.29,
-          "return_pct": -45.2
+          "return_pct": -49.0
         },
         "etf": {
           "count": 0,
@@ -3627,8 +3627,8 @@
         "status": "SHORT_TERM",
         "days_to_long_term": 365,
         "alert": "365 days until long-term eligible",
-        "gain_loss_pct": -45.3,
-        "gain_loss_dollars": -1.94
+        "gain_loss_pct": -49.0,
+        "gain_loss_dollars": -2.1
       }
     ],
     "tax_alerts": [],
@@ -3639,14 +3639,14 @@
       "yield_on_portfolio": 0
     },
     "benchmark_comparison": {
-      "portfolio_return": -45.22,
+      "portfolio_return": -48.95,
       "spy_return": 1.59,
       "qqq_return": 3.23,
-      "vs_spy": -46.81,
-      "vs_qqq": -48.45,
+      "vs_spy": -50.54,
+      "vs_qqq": -52.18,
       "beating_spy": "False",
       "beating_qqq": "False",
-      "alpha": -47.63
+      "alpha": -51.36
     },
     "entry_alerts": [
       {
@@ -3673,30 +3673,30 @@
       {
         "ticker": "ETH",
         "type": "RSI_OVERSOLD",
-        "price": 1368.77,
-        "rsi": 25.63,
-        "message": "\ud83d\udcc9 ETH RSI at 25.63 - oversold entry zone"
+        "price": 1330.32,
+        "rsi": 14.09,
+        "message": "\ud83d\udcc9 ETH RSI at 14.09 - oversold entry zone"
       },
       {
         "ticker": "SOL",
         "type": "RSI_OVERSOLD",
-        "price": 54.35,
-        "rsi": 24.98,
-        "message": "\ud83d\udcc9 SOL RSI at 24.98 - oversold entry zone"
+        "price": 55.43,
+        "rsi": 21.82,
+        "message": "\ud83d\udcc9 SOL RSI at 21.82 - oversold entry zone"
       },
       {
         "ticker": "FET",
         "type": "NEAR_SUPPORT",
-        "price": 0.1,
-        "support": 0.1,
-        "message": "\ud83d\udee1\ufe0f FET near support $0.10 - potential entry"
+        "price": 0.09,
+        "support": 0.09,
+        "message": "\ud83d\udee1\ufe0f FET near support $0.09 - potential entry"
       },
       {
         "ticker": "DOGE",
         "type": "RSI_OVERSOLD",
         "price": 0.04,
-        "rsi": 28.51,
-        "message": "\ud83d\udcc9 DOGE RSI at 28.51 - oversold entry zone"
+        "rsi": 25.89,
+        "message": "\ud83d\udcc9 DOGE RSI at 25.89 - oversold entry zone"
       }
     ],
     "position_sizing": [
@@ -3704,15 +3704,15 @@
         "ticker": "MSTR",
         "current_price": 64.4,
         "suggested_stop": 63.53,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.0,
         "position_pct": 10.0
       },
       {
         "ticker": "COIN",
         "current_price": 91.32,
-        "suggested_stop": 90.68,
-        "suggested_amount": 0.24,
+        "suggested_stop": 90.67,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.0,
         "position_pct": 10.0
       },
@@ -3720,7 +3720,7 @@
         "ticker": "TSLA",
         "current_price": 410.65,
         "suggested_stop": 369.58,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3728,7 +3728,7 @@
         "ticker": "PLTR",
         "current_price": 177.92,
         "suggested_stop": 160.13,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3736,7 +3736,7 @@
         "ticker": "NVDA",
         "current_price": 138.81,
         "suggested_stop": 124.93,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3744,7 +3744,7 @@
         "ticker": "AMD",
         "current_price": 451.14,
         "suggested_stop": 406.03,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3752,7 +3752,7 @@
         "ticker": "AVGO",
         "current_price": 317.18,
         "suggested_stop": 285.46,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3760,7 +3760,7 @@
         "ticker": "META",
         "current_price": 625.7,
         "suggested_stop": 563.13,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3768,15 +3768,15 @@
         "ticker": "GOOGL",
         "current_price": 285.39,
         "suggested_stop": 262.73,
-        "suggested_amount": 0.24,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
       {
         "ticker": "MSFT",
         "current_price": 450.0,
-        "suggested_stop": 446.2,
-        "suggested_amount": 0.24,
+        "suggested_stop": 446.13,
+        "suggested_amount": 0.22,
         "risk_if_stopped": 0.0,
         "position_pct": 10.0
       }
@@ -3806,30 +3806,30 @@
       {
         "ticker": "ETH",
         "type": "RSI_OVERSOLD",
-        "price": 1368.77,
-        "rsi": 25.63,
-        "message": "\ud83d\udcc9 ETH RSI at 25.63 - oversold entry zone"
+        "price": 1330.32,
+        "rsi": 14.09,
+        "message": "\ud83d\udcc9 ETH RSI at 14.09 - oversold entry zone"
       },
       {
         "ticker": "SOL",
         "type": "RSI_OVERSOLD",
-        "price": 54.35,
-        "rsi": 24.98,
-        "message": "\ud83d\udcc9 SOL RSI at 24.98 - oversold entry zone"
+        "price": 55.43,
+        "rsi": 21.82,
+        "message": "\ud83d\udcc9 SOL RSI at 21.82 - oversold entry zone"
       },
       {
         "ticker": "FET",
         "type": "NEAR_SUPPORT",
-        "price": 0.1,
-        "support": 0.1,
-        "message": "\ud83d\udee1\ufe0f FET near support $0.10 - potential entry"
+        "price": 0.09,
+        "support": 0.09,
+        "message": "\ud83d\udee1\ufe0f FET near support $0.09 - potential entry"
       },
       {
         "ticker": "DOGE",
         "type": "RSI_OVERSOLD",
         "price": 0.04,
-        "rsi": 28.51,
-        "message": "\ud83d\udcc9 DOGE RSI at 28.51 - oversold entry zone"
+        "rsi": 25.89,
+        "message": "\ud83d\udcc9 DOGE RSI at 25.89 - oversold entry zone"
       }
     ]
   },
