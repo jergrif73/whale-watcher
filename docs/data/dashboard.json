@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05 22:30:10",
+  "generated_at": "2026-12-06 12:42:04",
   "deep_analysis_enabled": false,
   "portfolio": [
     {
       "symbol": "BTC",
       "yf_symbol": "BTC-USD",
-      "price": 43723.44,
+      "price": 46899.43,
       "amount_invested": 4.29,
-      "current_value": 2.25,
+      "current_value": 2.42,
       "trend": "DOWN",
-      "rsi": 12.0,
-      "signal": "\ud83d\uded1 STOP LOSS -47.5%",
+      "rsi": 21.5,
+      "signal": "\ud83d\uded1 STOP LOSS -43.7%",
       "color": "red",
       "action": "SELL_ALL",
       "priority": 100,
@@ -18,25 +18,20 @@
         "Hard stop loss triggered at -15.0%",
         "Cut losses to preserve capital"
       ],
-      "risk_score": 97,
+      "risk_score": 87,
       "whale_intel": "",
       "holding_days": null,
-      "gain_loss_pct": -47.5,
-      "gain_loss_dollars": -2.04,
-      "daily_change": -3.6,
-      "weekly_change": -27.08,
-      "vol_ratio": 2.26,
+      "gain_loss_pct": -43.7,
+      "gain_loss_dollars": -1.87,
+      "daily_change": 9.0,
+      "weekly_change": -21.22,
+      "vol_ratio": 1.06,
       "vol_pattern": "DISTRIBUTION",
       "peak_since_buy": 85594.55,
-      "drawdown_from_peak": -48.9,
-      "support": 41185.41,
-      "resistance": 65604.6,
+      "drawdown_from_peak": -45.2,
+      "support": 40863.93,
+      "resistance": 65365.13,
       "price_history": [
-        {
-          "date": "2026-11-06",
-          "close": 75746.93,
-          "volume": 29286736588
-        },
         {
           "date": "2026-11-07",
           "close": 75747.58,
@@ -179,8 +174,13 @@
         },
         {
           "date": "2026-12-05",
-          "close": 43723.44,
-          "volume": 101461712896
+          "close": 43018.34,
+          "volume": 84404762936
+        },
+        {
+          "date": "2026-12-06",
+          "close": 46899.43,
+          "volume": 52143722496
         }
       ],
       "is_owned": true,
@@ -2635,29 +2635,24 @@
     {
       "symbol": "ETH",
       "yf_symbol": "ETH-USD",
-      "price": 1342.68,
+      "price": 1443.54,
       "entry_price": 0,
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 14.45,
+      "rsi": 25.62,
       "signal": "\u2705 BUY DIP",
       "color": "green",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -4.9,
-      "weekly_change": -18.85,
-      "vol_ratio": 2.971883139258052,
+      "daily_change": 8.7,
+      "weekly_change": -13.2,
+      "vol_ratio": 1.4717030882747637,
       "vol_pattern": "DISTRIBUTION",
-      "support": 1262.9,
-      "resistance": 1863.97,
+      "support": 1245.52,
+      "resistance": 1842.19,
       "price_history": [
-        {
-          "date": "2026-11-06",
-          "close": 2235.05,
-          "volume": 10951316625
-        },
         {
           "date": "2026-11-07",
           "close": 2236.32,
@@ -2800,8 +2795,13 @@
         },
         {
           "date": "2026-12-05",
-          "close": 1342.68,
-          "volume": 42685378560
+          "close": 1327.89,
+          "volume": 35359612737
+        },
+        {
+          "date": "2026-12-06",
+          "close": 1443.54,
+          "volume": 24356497408
         }
       ],
       "is_owned": false
@@ -2809,29 +2809,24 @@
     {
       "symbol": "SOL",
       "yf_symbol": "SOL-USD",
-      "price": 57.02,
+      "price": 61.79,
       "entry_price": 0,
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 23.22,
-      "signal": "\u2705 BUY DIP",
-      "color": "green",
+      "rsi": 35.37,
+      "signal": "\ud83d\udcc9 DISTRIBUTION",
+      "color": "orange",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -1.0,
-      "weekly_change": -20.08,
-      "vol_ratio": 2.9844664515391366,
+      "daily_change": 9.3,
+      "weekly_change": -14.74,
+      "vol_ratio": 1.424024962721866,
       "vol_pattern": "DISTRIBUTION",
-      "support": 53.43,
+      "support": 53.33,
       "resistance": 78.29,
       "price_history": [
-        {
-          "date": "2026-11-06",
-          "close": 90.06,
-          "volume": 2506740041
-        },
         {
           "date": "2026-11-07",
           "close": 89.67,
@@ -2974,8 +2969,13 @@
         },
         {
           "date": "2026-12-05",
-          "close": 57.02,
-          "volume": 10631519232
+          "close": 56.54,
+          "volume": 7714116395
+        },
+        {
+          "date": "2026-12-06",
+          "close": 61.79,
+          "volume": 5723550720
         }
       ],
       "is_owned": false
@@ -2988,24 +2988,19 @@
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 37.83,
+      "rsi": 43.83,
       "signal": "\ud83d\udcc9 DISTRIBUTION",
       "color": "orange",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -0.0,
-      "weekly_change": -23.05,
-      "vol_ratio": 1.6380465867058316,
+      "daily_change": 6.0,
+      "weekly_change": -18.44,
+      "vol_ratio": 1.342626549416952,
       "vol_pattern": "DISTRIBUTION",
       "support": 0.09,
       "resistance": 0.13,
       "price_history": [
-        {
-          "date": "2026-11-06",
-          "close": 0.15,
-          "volume": 134609073
-        },
         {
           "date": "2026-11-07",
           "close": 0.14,
@@ -3148,8 +3143,13 @@
         },
         {
           "date": "2026-12-05",
+          "close": 0.09,
+          "volume": 209935748
+        },
+        {
+          "date": "2026-12-06",
           "close": 0.1,
-          "volume": 236174160
+          "volume": 205305600
         }
       ],
       "is_owned": false
@@ -3157,29 +3157,24 @@
     {
       "symbol": "DOGE",
       "yf_symbol": "DOGE-USD",
-      "price": 0.04,
+      "price": 0.05,
       "entry_price": 0,
       "cost_basis": 0,
       "shares": 0,
       "trend": "DOWN",
-      "rsi": 27.16,
-      "signal": "\u2705 BUY DIP",
-      "color": "green",
+      "rsi": 38.44,
+      "signal": "\ud83d\udcc8 BIG MOVE (10.0%)",
+      "color": "purple",
       "whale_intel": "",
       "holding_days": null,
       "gain_loss_pct": 0,
-      "daily_change": -4.1,
-      "weekly_change": -21.77,
-      "vol_ratio": 3.4807603954843915,
+      "daily_change": 10.0,
+      "weekly_change": -17.39,
+      "vol_ratio": 1.3086036149265856,
       "vol_pattern": "DISTRIBUTION",
       "support": 0.04,
       "resistance": 0.06,
       "price_history": [
-        {
-          "date": "2026-11-06",
-          "close": 0.07,
-          "volume": 523990636
-        },
         {
           "date": "2026-11-07",
           "close": 0.07,
@@ -3323,7 +3318,12 @@
         {
           "date": "2026-12-05",
           "close": 0.04,
-          "volume": 2087476736
+          "volume": 1482043180
+        },
+        {
+          "date": "2026-12-06",
+          "close": 0.05,
+          "volume": 913683840
         }
       ],
       "is_owned": false
@@ -3343,13 +3343,36 @@
   },
   "summary": {
     "total_invested": 4.29,
-    "total_current": 2.25,
-    "total_gain_loss": -2.04,
-    "total_gain_loss_pct": -47.55,
+    "total_current": 2.42,
+    "total_gain_loss": -1.87,
+    "total_gain_loss_pct": -43.59,
     "position_count": 1,
-    "avg_risk_score": 97.0
+    "avg_risk_score": 87.0
   },
   "recent_signals": [
+    {
+      "timestamp": "2026-12-06T12:42:05.993354+00:00",
+      "ticker": "BTC",
+      "action": "SELL_ALL",
+      "price": "46899.43",
+      "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+      "entry_price": "83275.93",
+      "gain_loss_pct": "-43.7"
+    },
+    {
+      "timestamp": "2026-12-06T12:42:14.282037+00:00",
+      "ticker": "ETH",
+      "action": "BUY_SIGNAL",
+      "price": "1443.54",
+      "notes": "RSI oversold: 25.62"
+    },
+    {
+      "timestamp": "2026-12-06T12:42:16.413685+00:00",
+      "ticker": "DOGE",
+      "action": "ALERT",
+      "price": "0.05",
+      "notes": "Major move: 10.0%"
+    },
     {
       "timestamp": "2026-12-05T22:30:11.065929+00:00",
       "ticker": "BTC",
@@ -3474,29 +3497,6 @@
       "action": "ALERT",
       "price": "0.04",
       "notes": "Major move: -22.6%"
-    },
-    {
-      "timestamp": "2026-12-04T13:49:33.302633+00:00",
-      "ticker": "BTC",
-      "action": "SELL_ALL",
-      "price": "52230.23",
-      "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-      "entry_price": "83275.93",
-      "gain_loss_pct": "-37.3"
-    },
-    {
-      "timestamp": "2026-12-04T13:49:33.862267+00:00",
-      "ticker": "MSTR",
-      "action": "ALERT",
-      "price": "70.96",
-      "notes": "Major move: -15.5%"
-    },
-    {
-      "timestamp": "2026-12-04T13:49:34.125174+00:00",
-      "ticker": "COIN",
-      "action": "BUY_SIGNAL",
-      "price": "97.38",
-      "notes": "RSI oversold: 25.4"
     }
   ],
   "trade_history": [
@@ -3594,17 +3594,17 @@
       "losers": 1,
       "win_rate": 0.0,
       "total_gain": 0,
-      "total_loss": 2.04,
-      "net_pnl": -2.04,
+      "total_loss": 1.87,
+      "net_pnl": -1.87,
       "avg_win": 0,
-      "avg_loss": 2.04,
+      "avg_loss": 1.87,
       "profit_factor": 0.0,
       "categories": {
         "crypto": {
           "count": 1,
-          "pnl": -2.04,
+          "pnl": -1.87,
           "invested": 4.29,
-          "return_pct": -47.6
+          "return_pct": -43.6
         },
         "etf": {
           "count": 0,
@@ -3627,8 +3627,8 @@
         "status": "SHORT_TERM",
         "days_to_long_term": 365,
         "alert": "365 days until long-term eligible",
-        "gain_loss_pct": -47.5,
-        "gain_loss_dollars": -2.04
+        "gain_loss_pct": -43.7,
+        "gain_loss_dollars": -1.87
       }
     ],
     "tax_alerts": [],
@@ -3639,14 +3639,14 @@
       "yield_on_portfolio": 0
     },
     "benchmark_comparison": {
-      "portfolio_return": -47.55,
+      "portfolio_return": -43.59,
       "spy_return": 1.59,
       "qqq_return": 3.23,
-      "vs_spy": -49.14,
-      "vs_qqq": -50.78,
+      "vs_spy": -45.18,
+      "vs_qqq": -46.82,
       "beating_spy": "False",
       "beating_qqq": "False",
-      "alpha": -49.96
+      "alpha": -46.0
     },
     "entry_alerts": [
       {
@@ -3673,23 +3673,9 @@
       {
         "ticker": "ETH",
         "type": "RSI_OVERSOLD",
-        "price": 1342.68,
-        "rsi": 14.45,
-        "message": "\ud83d\udcc9 ETH RSI at 14.45 - oversold entry zone"
-      },
-      {
-        "ticker": "SOL",
-        "type": "RSI_OVERSOLD",
-        "price": 57.02,
-        "rsi": 23.22,
-        "message": "\ud83d\udcc9 SOL RSI at 23.22 - oversold entry zone"
-      },
-      {
-        "ticker": "DOGE",
-        "type": "RSI_OVERSOLD",
-        "price": 0.04,
-        "rsi": 27.16,
-        "message": "\ud83d\udcc9 DOGE RSI at 27.16 - oversold entry zone"
+        "price": 1443.54,
+        "rsi": 25.62,
+        "message": "\ud83d\udcc9 ETH RSI at 25.62 - oversold entry zone"
       }
     ],
     "position_sizing": [
@@ -3697,7 +3683,7 @@
         "ticker": "MSTR",
         "current_price": 64.4,
         "suggested_stop": 63.53,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.0,
         "position_pct": 10.0
       },
@@ -3705,7 +3691,7 @@
         "ticker": "COIN",
         "current_price": 91.32,
         "suggested_stop": 90.67,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.0,
         "position_pct": 10.0
       },
@@ -3713,7 +3699,7 @@
         "ticker": "TSLA",
         "current_price": 410.65,
         "suggested_stop": 369.58,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3721,7 +3707,7 @@
         "ticker": "PLTR",
         "current_price": 177.92,
         "suggested_stop": 160.13,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3729,7 +3715,7 @@
         "ticker": "NVDA",
         "current_price": 138.81,
         "suggested_stop": 124.93,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3737,7 +3723,7 @@
         "ticker": "AMD",
         "current_price": 451.14,
         "suggested_stop": 406.03,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3745,7 +3731,7 @@
         "ticker": "AVGO",
         "current_price": 317.18,
         "suggested_stop": 285.46,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3753,7 +3739,7 @@
         "ticker": "META",
         "current_price": 625.7,
         "suggested_stop": 563.13,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3761,7 +3747,7 @@
         "ticker": "GOOGL",
         "current_price": 285.39,
         "suggested_stop": 262.73,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.02,
         "position_pct": 10.0
       },
@@ -3769,7 +3755,7 @@
         "ticker": "MSFT",
         "current_price": 450.0,
         "suggested_stop": 446.13,
-        "suggested_amount": 0.22,
+        "suggested_amount": 0.24,
         "risk_if_stopped": 0.0,
         "position_pct": 10.0
       }
@@ -3799,23 +3785,9 @@
       {
         "ticker": "ETH",
         "type": "RSI_OVERSOLD",
-        "price": 1342.68,
-        "rsi": 14.45,
-        "message": "\ud83d\udcc9 ETH RSI at 14.45 - oversold entry zone"
-      },
-      {
-        "ticker": "SOL",
-        "type": "RSI_OVERSOLD",
-        "price": 57.02,
-        "rsi": 23.22,
-        "message": "\ud83d\udcc9 SOL RSI at 23.22 - oversold entry zone"
-      },
-      {
-        "ticker": "DOGE",
-        "type": "RSI_OVERSOLD",
-        "price": 0.04,
-        "rsi": 27.16,
-        "message": "\ud83d\udcc9 DOGE RSI at 27.16 - oversold entry zone"
+        "price": 1443.54,
+        "rsi": 25.62,
+        "message": "\ud83d\udcc9 ETH RSI at 25.62 - oversold entry zone"
       }
     ]
   },

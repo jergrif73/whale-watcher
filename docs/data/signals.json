@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-06T12:42:05.993354+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "46899.43",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-43.7"
+  },
+  {
+    "timestamp": "2026-12-06T12:42:14.282037+00:00",
+    "ticker": "ETH",
+    "action": "BUY_SIGNAL",
+    "price": "1443.54",
+    "notes": "RSI oversold: 25.62"
+  },
+  {
+    "timestamp": "2026-12-06T12:42:16.413685+00:00",
+    "ticker": "DOGE",
+    "action": "ALERT",
+    "price": "0.05",
+    "notes": "Major move: 10.0%"
+  },
+  {
     "timestamp": "2026-12-05T22:30:11.065929+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -123,28 +146,5 @@
     "action": "ALERT",
     "price": "0.04",
     "notes": "Major move: -22.6%"
-  },
-  {
-    "timestamp": "2026-12-04T13:49:33.302633+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "52230.23",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-37.3"
-  },
-  {
-    "timestamp": "2026-12-04T13:49:33.862267+00:00",
-    "ticker": "MSTR",
-    "action": "ALERT",
-    "price": "70.96",
-    "notes": "Major move: -15.5%"
-  },
-  {
-    "timestamp": "2026-12-04T13:49:34.125174+00:00",
-    "ticker": "COIN",
-    "action": "BUY_SIGNAL",
-    "price": "97.38",
-    "notes": "RSI oversold: 25.4"
   }
 ]
