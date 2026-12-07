@@ -1,5 +1,49 @@
 [
   {
+    "timestamp": "2026-12-07T14:19:34.114713+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "46539.34",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-44.1"
+  },
+  {
+    "timestamp": "2026-12-07T14:19:34.772331+00:00",
+    "ticker": "MSTR",
+    "action": "BUY_SIGNAL",
+    "price": "64.4",
+    "notes": "RSI oversold: 20.58"
+  },
+  {
+    "timestamp": "2026-12-07T14:19:35.269992+00:00",
+    "ticker": "COIN",
+    "action": "BUY_SIGNAL",
+    "price": "91.32",
+    "notes": "RSI oversold: 24.3"
+  },
+  {
+    "timestamp": "2026-12-07T14:19:37.395282+00:00",
+    "ticker": "MSFT",
+    "action": "BUY_SIGNAL",
+    "price": "450.0",
+    "notes": "RSI oversold: 16.32"
+  },
+  {
+    "timestamp": "2026-12-07T14:19:37.829099+00:00",
+    "ticker": "SOXL",
+    "action": "ALERT",
+    "price": "38.2",
+    "notes": "Major move: -19.8%"
+  },
+  {
+    "timestamp": "2026-12-07T14:19:39.384462+00:00",
+    "ticker": "ETH",
+    "action": "BUY_SIGNAL",
+    "price": "1456.61",
+    "notes": "RSI oversold: 27.87"
+  },
+  {
     "timestamp": "2026-12-06T22:29:59.156679+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -106,47 +150,5 @@
     "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
     "entry_price": "83275.93",
     "gain_loss_pct": "-45.3"
-  },
-  {
-    "timestamp": "2026-12-04T22:49:01.665382+00:00",
-    "ticker": "MSTR",
-    "action": "BUY_SIGNAL",
-    "price": "64.4",
-    "notes": "RSI oversold: 20.58"
-  },
-  {
-    "timestamp": "2026-12-04T22:49:01.989440+00:00",
-    "ticker": "COIN",
-    "action": "BUY_SIGNAL",
-    "price": "91.32",
-    "notes": "RSI oversold: 24.3"
-  },
-  {
-    "timestamp": "2026-12-04T22:49:04.313708+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "450.0",
-    "notes": "RSI oversold: 16.32"
-  },
-  {
-    "timestamp": "2026-12-04T22:49:04.702574+00:00",
-    "ticker": "SOXL",
-    "action": "ALERT",
-    "price": "38.2",
-    "notes": "Major move: -19.8%"
-  },
-  {
-    "timestamp": "2026-12-04T22:49:06.013997+00:00",
-    "ticker": "ETH",
-    "action": "ALERT",
-    "price": "1368.77",
-    "notes": "Major move: -15.0%"
-  },
-  {
-    "timestamp": "2026-12-04T22:49:06.333824+00:00",
-    "ticker": "SOL",
-    "action": "ALERT",
-    "price": "54.35",
-    "notes": "Major move: -21.0%"
   }
 ]
