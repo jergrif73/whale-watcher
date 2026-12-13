@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-13T18:34:08.934240+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "48045.1",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-42.3"
+  },
+  {
+    "timestamp": "2026-12-13T18:34:14.805489+00:00",
+    "ticker": "SOL",
+    "action": "BUY_SIGNAL",
+    "price": "57.81",
+    "notes": "RSI oversold: 29.44"
+  },
+  {
+    "timestamp": "2026-12-13T18:34:15.220735+00:00",
+    "ticker": "FET",
+    "action": "BUY_SIGNAL",
+    "price": "0.09",
+    "notes": "RSI oversold: 1.64"
+  },
+  {
     "timestamp": "2026-12-12T19:00:39.619775+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -129,26 +152,5 @@
     "action": "BUY_SIGNAL",
     "price": "458.57",
     "notes": "RSI oversold: 23.65"
-  },
-  {
-    "timestamp": "2026-12-08T04:41:00.438812+00:00",
-    "ticker": "SOXL",
-    "action": "ALERT",
-    "price": "33.36",
-    "notes": "Major move: -12.7%"
-  },
-  {
-    "timestamp": "2026-12-08T04:41:01.782324+00:00",
-    "ticker": "ETH",
-    "action": "BUY_SIGNAL",
-    "price": "1441.5",
-    "notes": "RSI oversold: 25.91"
-  },
-  {
-    "timestamp": "2026-12-08T04:41:02.081252+00:00",
-    "ticker": "SOL",
-    "action": "BUY_SIGNAL",
-    "price": "59.54",
-    "notes": "RSI oversold: 29.1"
   }
 ]
