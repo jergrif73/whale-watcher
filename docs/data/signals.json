@@ -1,5 +1,70 @@
 [
   {
+    "timestamp": "2026-12-16T22:48:30.672997+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "44000.27",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-47.2"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:30.916971+00:00",
+    "ticker": "MSTR",
+    "action": "BUY_SIGNAL",
+    "price": "53.63",
+    "notes": "RSI oversold: 25.65"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:31.671608+00:00",
+    "ticker": "NVDA",
+    "action": "BUY_SIGNAL",
+    "price": "123.28",
+    "notes": "RSI oversold: 27.95"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:32.748489+00:00",
+    "ticker": "MSFT",
+    "action": "BUY_SIGNAL",
+    "price": "422.29",
+    "notes": "RSI oversold: 23.87"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:33.004740+00:00",
+    "ticker": "SOXL",
+    "action": "ALERT",
+    "price": "35.96",
+    "notes": "Major move: 19.3%"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:34.331252+00:00",
+    "ticker": "ETH",
+    "action": "BUY_SIGNAL",
+    "price": "1355.78",
+    "notes": "RSI oversold: 29.97"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:34.514819+00:00",
+    "ticker": "SOL",
+    "action": "BUY_SIGNAL",
+    "price": "54.37",
+    "notes": "RSI oversold: 25.29"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:34.773740+00:00",
+    "ticker": "FET",
+    "action": "BUY_SIGNAL",
+    "price": "0.08",
+    "notes": "RSI oversold: 2.78"
+  },
+  {
+    "timestamp": "2026-12-16T22:48:35.517603+00:00",
+    "ticker": "DOGE",
+    "action": "BUY_SIGNAL",
+    "price": "0.04",
+    "notes": "RSI oversold: 24.11"
+  },
+  {
     "timestamp": "2026-12-16T14:57:01.682951+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -79,70 +144,5 @@
     "action": "BUY_SIGNAL",
     "price": "119.22",
     "notes": "RSI oversold: 20.31"
-  },
-  {
-    "timestamp": "2026-12-15T23:54:29.179730+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "422.28",
-    "notes": "RSI oversold: 22.77"
-  },
-  {
-    "timestamp": "2026-12-15T23:54:31.922968+00:00",
-    "ticker": "SOL",
-    "action": "BUY_SIGNAL",
-    "price": "54.81",
-    "notes": "RSI oversold: 24.16"
-  },
-  {
-    "timestamp": "2026-12-15T23:54:32.760829+00:00",
-    "ticker": "FET",
-    "action": "BUY_SIGNAL",
-    "price": "0.08",
-    "notes": "RSI oversold: 2.39"
-  },
-  {
-    "timestamp": "2026-12-15T23:54:33.890050+00:00",
-    "ticker": "DOGE",
-    "action": "BUY_SIGNAL",
-    "price": "0.04",
-    "notes": "RSI oversold: 23.34"
-  },
-  {
-    "timestamp": "2026-12-14T20:06:13.192655+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "46705.97",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-43.9"
-  },
-  {
-    "timestamp": "2026-12-14T20:06:13.791602+00:00",
-    "ticker": "MSTR",
-    "action": "BUY_SIGNAL",
-    "price": "60.18",
-    "notes": "RSI oversold: 28.69"
-  },
-  {
-    "timestamp": "2026-12-14T20:06:15.072662+00:00",
-    "ticker": "NVDA",
-    "action": "BUY_SIGNAL",
-    "price": "125.99",
-    "notes": "RSI oversold: 19.38"
-  },
-  {
-    "timestamp": "2026-12-14T20:06:16.836684+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "429.8",
-    "notes": "RSI oversold: 26.2"
-  },
-  {
-    "timestamp": "2026-12-14T20:06:19.107279+00:00",
-    "ticker": "SOL",
-    "action": "BUY_SIGNAL",
-    "price": "57.07",
-    "notes": "RSI oversold: 25.83"
   }
 ]
