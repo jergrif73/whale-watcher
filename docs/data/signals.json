@@ -1,5 +1,56 @@
 [
   {
+    "timestamp": "2026-12-17T20:04:32.516362+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "45808.63",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-45.0"
+  },
+  {
+    "timestamp": "2026-12-17T20:04:32.851273+00:00",
+    "ticker": "MSTR",
+    "action": "BUY_SIGNAL",
+    "price": "58.49",
+    "notes": "RSI oversold: 29.81"
+  },
+  {
+    "timestamp": "2026-12-17T20:04:33.984966+00:00",
+    "ticker": "NVDA",
+    "action": "ALERT",
+    "price": "138.21",
+    "notes": "Major move: 12.1%"
+  },
+  {
+    "timestamp": "2026-12-17T20:04:34.181679+00:00",
+    "ticker": "AMD",
+    "action": "ALERT",
+    "price": "502.34",
+    "notes": "Major move: 10.5%"
+  },
+  {
+    "timestamp": "2026-12-17T20:04:35.427678+00:00",
+    "ticker": "SOXL",
+    "action": "ALERT",
+    "price": "44.33",
+    "notes": "Major move: 23.3%"
+  },
+  {
+    "timestamp": "2026-12-17T20:04:35.712285+00:00",
+    "ticker": "TQQQ",
+    "action": "ALERT",
+    "price": "51.2",
+    "notes": "Major move: 12.7%"
+  },
+  {
+    "timestamp": "2026-12-17T20:04:37.091556+00:00",
+    "ticker": "FET",
+    "action": "ALERT",
+    "price": "0.09",
+    "notes": "Major move: 14.7%"
+  },
+  {
     "timestamp": "2026-12-17T10:38:34.795313+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -93,56 +144,5 @@
     "action": "BUY_SIGNAL",
     "price": "54.37",
     "notes": "RSI oversold: 25.29"
-  },
-  {
-    "timestamp": "2026-12-16T22:48:34.773740+00:00",
-    "ticker": "FET",
-    "action": "BUY_SIGNAL",
-    "price": "0.08",
-    "notes": "RSI oversold: 2.78"
-  },
-  {
-    "timestamp": "2026-12-16T22:48:35.517603+00:00",
-    "ticker": "DOGE",
-    "action": "BUY_SIGNAL",
-    "price": "0.04",
-    "notes": "RSI oversold: 24.11"
-  },
-  {
-    "timestamp": "2026-12-16T14:57:01.682951+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "43301.97",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-48.0"
-  },
-  {
-    "timestamp": "2026-12-16T14:57:02.038609+00:00",
-    "ticker": "MSTR",
-    "action": "BUY_SIGNAL",
-    "price": "53.54",
-    "notes": "RSI oversold: 25.61"
-  },
-  {
-    "timestamp": "2026-12-16T14:57:03.158320+00:00",
-    "ticker": "NVDA",
-    "action": "BUY_SIGNAL",
-    "price": "121.44",
-    "notes": "RSI oversold: 25.61"
-  },
-  {
-    "timestamp": "2026-12-16T14:57:04.766123+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "419.89",
-    "notes": "RSI oversold: 23.43"
-  },
-  {
-    "timestamp": "2026-12-16T14:57:05.105872+00:00",
-    "ticker": "SOXL",
-    "action": "ALERT",
-    "price": "33.72",
-    "notes": "Major move: 11.9%"
   }
 ]
