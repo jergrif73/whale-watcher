@@ -1,5 +1,42 @@
 [
   {
+    "timestamp": "2026-12-18T10:07:09.566992+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "44211.04",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-46.9"
+  },
+  {
+    "timestamp": "2026-12-18T10:07:11.100697+00:00",
+    "ticker": "NVDA",
+    "action": "ALERT",
+    "price": "137.77",
+    "notes": "Major move: 11.8%"
+  },
+  {
+    "timestamp": "2026-12-18T10:07:11.317695+00:00",
+    "ticker": "AMD",
+    "action": "ALERT",
+    "price": "507.18",
+    "notes": "Major move: 11.6%"
+  },
+  {
+    "timestamp": "2026-12-18T10:07:12.478968+00:00",
+    "ticker": "SOXL",
+    "action": "ALERT",
+    "price": "45.1",
+    "notes": "Major move: 25.4%"
+  },
+  {
+    "timestamp": "2026-12-18T10:07:12.848613+00:00",
+    "ticker": "TQQQ",
+    "action": "ALERT",
+    "price": "51.51",
+    "notes": "Major move: 13.3%"
+  },
+  {
     "timestamp": "2026-12-17T20:04:32.516362+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -109,40 +146,5 @@
     "action": "BUY_SIGNAL",
     "price": "53.63",
     "notes": "RSI oversold: 25.65"
-  },
-  {
-    "timestamp": "2026-12-16T22:48:31.671608+00:00",
-    "ticker": "NVDA",
-    "action": "BUY_SIGNAL",
-    "price": "123.28",
-    "notes": "RSI oversold: 27.95"
-  },
-  {
-    "timestamp": "2026-12-16T22:48:32.748489+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "422.29",
-    "notes": "RSI oversold: 23.87"
-  },
-  {
-    "timestamp": "2026-12-16T22:48:33.004740+00:00",
-    "ticker": "SOXL",
-    "action": "ALERT",
-    "price": "35.96",
-    "notes": "Major move: 19.3%"
-  },
-  {
-    "timestamp": "2026-12-16T22:48:34.331252+00:00",
-    "ticker": "ETH",
-    "action": "BUY_SIGNAL",
-    "price": "1355.78",
-    "notes": "RSI oversold: 29.97"
-  },
-  {
-    "timestamp": "2026-12-16T22:48:34.514819+00:00",
-    "ticker": "SOL",
-    "action": "BUY_SIGNAL",
-    "price": "54.37",
-    "notes": "RSI oversold: 25.29"
   }
 ]
