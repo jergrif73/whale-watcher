@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-20T19:39:58.000202+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "46811.17",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-43.8"
+  },
+  {
     "timestamp": "2026-12-20T09:47:14.138583+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -145,12 +154,5 @@
     "action": "BUY_SIGNAL",
     "price": "123.28",
     "notes": "RSI oversold: 27.95"
-  },
-  {
-    "timestamp": "2026-12-17T10:38:37.216683+00:00",
-    "ticker": "MSFT",
-    "action": "BUY_SIGNAL",
-    "price": "422.29",
-    "notes": "RSI oversold: 23.87"
   }
 ]
