@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-22T10:52:47.417598+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "45577.47",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-45.3"
+  },
+  {
+    "timestamp": "2026-12-22T10:52:47.760258+00:00",
+    "ticker": "MSTR",
+    "action": "BUY_SIGNAL",
+    "price": "57.98",
+    "notes": "RSI oversold: 23.23"
+  },
+  {
     "timestamp": "2026-12-21T22:46:00.183360+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -142,19 +158,5 @@
     "action": "ALERT",
     "price": "44.33",
     "notes": "Major move: 23.3%"
-  },
-  {
-    "timestamp": "2026-12-17T20:04:35.712285+00:00",
-    "ticker": "TQQQ",
-    "action": "ALERT",
-    "price": "51.2",
-    "notes": "Major move: 12.7%"
-  },
-  {
-    "timestamp": "2026-12-17T20:04:37.091556+00:00",
-    "ticker": "FET",
-    "action": "ALERT",
-    "price": "0.09",
-    "notes": "Major move: 14.7%"
   }
 ]
