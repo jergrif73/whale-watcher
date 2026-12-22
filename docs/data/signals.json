@@ -1,5 +1,28 @@
 [
   {
+    "timestamp": "2026-12-22T21:07:21.148503+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "47259.7",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-43.2"
+  },
+  {
+    "timestamp": "2026-12-22T21:07:21.508714+00:00",
+    "ticker": "MSTR",
+    "action": "BUY_SIGNAL",
+    "price": "61.51",
+    "notes": "RSI oversold: 28.93"
+  },
+  {
+    "timestamp": "2026-12-22T21:07:25.033125+00:00",
+    "ticker": "SOXL",
+    "action": "ALERT",
+    "price": "38.19",
+    "notes": "Major move: -13.7%"
+  },
+  {
     "timestamp": "2026-12-22T10:52:47.417598+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -137,26 +160,5 @@
     "action": "BUY_SIGNAL",
     "price": "58.49",
     "notes": "RSI oversold: 29.81"
-  },
-  {
-    "timestamp": "2026-12-17T20:04:33.984966+00:00",
-    "ticker": "NVDA",
-    "action": "ALERT",
-    "price": "138.21",
-    "notes": "Major move: 12.1%"
-  },
-  {
-    "timestamp": "2026-12-17T20:04:34.181679+00:00",
-    "ticker": "AMD",
-    "action": "ALERT",
-    "price": "502.34",
-    "notes": "Major move: 10.5%"
-  },
-  {
-    "timestamp": "2026-12-17T20:04:35.427678+00:00",
-    "ticker": "SOXL",
-    "action": "ALERT",
-    "price": "44.33",
-    "notes": "Major move: 23.3%"
   }
 ]
