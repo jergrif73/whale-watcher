@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2027-01-02T10:56:11.027194+00:00",
+    "ticker": "BTC",
+    "action": "SELL_ALL",
+    "price": "47130.79",
+    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
+    "entry_price": "83275.93",
+    "gain_loss_pct": "-43.4"
+  },
+  {
+    "timestamp": "2027-01-02T10:56:19.297446+00:00",
+    "ticker": "FET",
+    "action": "BUY_SIGNAL",
+    "price": "0.07",
+    "notes": "RSI oversold: 14.38"
+  },
+  {
     "timestamp": "2027-01-01T21:52:09.361218+00:00",
     "ticker": "BTC",
     "action": "SELL_ALL",
@@ -156,23 +172,5 @@
     "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
     "entry_price": "83275.93",
     "gain_loss_pct": "-39.7"
-  },
-  {
-    "timestamp": "2026-12-24T20:55:12.199739+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "48421.71",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-41.9"
-  },
-  {
-    "timestamp": "2026-12-24T10:59:39.226204+00:00",
-    "ticker": "BTC",
-    "action": "SELL_ALL",
-    "price": "48192.42",
-    "notes": "Hard stop loss triggered at -15.0%; Cut losses to preserve capital",
-    "entry_price": "83275.93",
-    "gain_loss_pct": "-42.1"
   }
 ]
